@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "name": "Bestie",
+        "message": "Happy Birthday! Have a blast! 🎉"
+    },
+    {
+        "id": 2,
+        "name": "Mom & Dad",
+        "message": "We are so proud of you. Love you!"
+    },
+    {
+        "id": 3,
+        "name": "Sarah",
+        "message": "Can't wait to celebrate! 🥂"
+    },
+    {
+        "id": 4,
+        "name": "Work Squad",
+        "message": "Have an amazing day off!"
+    },
+    {
+        "id": 5,
+        "name": "Alex",
+        "message": "To many more adventures together 🚀"
+    }
+]

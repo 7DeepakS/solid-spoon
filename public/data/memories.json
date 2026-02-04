@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "caption": "She smiled when I said her style felt like art.",
+        "image": "/images/img1.jpeg"
+    },
+    {
+        "id": 2,
+        "caption": "She smiled, closing her eyes — the moment felt complete",
+        "image": "/images/img2.jpeg"
+    },
+    {
+        "id": 3,
+        "caption": "She smiled in that crop top, and yeah… I love this picture",
+        "image": "/images/img3.jpeg"
+    },
+    {
+        "id": 4,
+        "caption": "I gave her flowers, she gave me that smile",
+        "image": "/images/img4.jpeg"
+    },
+    {
+        "id": 5,
+        "caption": "She looked at me while I talked, smiling like she already knew everything",
+        "image": "/images/img5.jpeg"
+    },
+    {
+        "id": 6,
+        "caption": "A mirror selfie and a kiss on my chin — nothing else mattered",
+        "image": "/images/img6.jpeg"
+    }
+]

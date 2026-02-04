@@ -1,0 +1,23 @@
+{
+    "recipientName": "My Love",
+    "landingMessage": "Happy Birthday",
+    "landingSubtext": "A journey through our most beautiful moments",
+    "letterTitle": "My Dearest,",
+    "letterContent": [
+        "On this special day, I want to tell you how much you mean to me.",
+        "You are the light in my life, the melody in my heart, and the reason for my smile.",
+        "Here's to celebrating you today and always.",
+        "Forever yours."
+    ],
+    "outroMessage": "I love you 3000 ❤️",
+    "audioUrl": "/audio.ogg",
+    "theme": {
+        "primary": "#ff9a9e",
+        "secondary": "#fad0c4",
+        "accent": "#a18cd1",
+        "background": "#fdfbfd",
+        "text": "#4a4a4a"
+    },
+    "timerTarget": "2023-01-01T00:00:00",
+    "timerTitle": "Moments Cherished Together"
+}
